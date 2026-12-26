@@ -462,7 +462,7 @@ security disclosures, contact:
 Author and Architect of Veil Routing Protocol (VRP)
 and Jumping VPN.
 
-**Email:** riabovasvitalijus@gmail.com
+**Email:** jumpingvpn@proton.me
 
 **GitHub:** https://github.com/Endless33
 
